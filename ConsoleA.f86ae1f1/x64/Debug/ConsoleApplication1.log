@@ -1,0 +1,84 @@
+﻿  ConsoleApplication1.cpp
+C:\Users\DELL\Desktop\Directries\RoadMapMohamed\Courses\Projet Bank C++ OOP  11\clsString.h(41,25): warning C4267: 'return': conversion from 'size_t' to 'short', possible loss of data
+  (compiling source file 'ConsoleApplication1.cpp')
+  
+C:\Users\DELL\Desktop\Directries\RoadMapMohamed\Courses\Projet Bank C++ OOP  11\clsString.h(46,29): warning C4267: 'return': conversion from 'size_t' to 'short', possible loss of data
+  (compiling source file 'ConsoleApplication1.cpp')
+  
+C:\Users\DELL\Desktop\Directries\RoadMapMohamed\Courses\Projet Bank C++ OOP  11\clsString.h(58,30): warning C4267: '=': conversion from 'size_t' to 'short', possible loss of data
+  (compiling source file 'ConsoleApplication1.cpp')
+  
+C:\Users\DELL\Desktop\Directries\RoadMapMohamed\Courses\Projet Bank C++ OOP  11\clsString.h(195,29): warning C4267: 'return': conversion from 'size_t' to 'short', possible loss of data
+  (compiling source file 'ConsoleApplication1.cpp')
+  
+C:\Users\DELL\Desktop\Directries\RoadMapMohamed\Courses\Projet Bank C++ OOP  11\clsString.h(326,30): warning C4267: '=': conversion from 'size_t' to 'short', possible loss of data
+  (compiling source file 'ConsoleApplication1.cpp')
+  
+C:\Users\DELL\Desktop\Directries\RoadMapMohamed\Courses\Projet Bank C++ OOP  11\clsString.h(374,22): warning C4267: 'initializing': conversion from 'size_t' to 'short', possible loss of data
+  (compiling source file 'ConsoleApplication1.cpp')
+  
+C:\Users\DELL\Desktop\Directries\RoadMapMohamed\Courses\Projet Bank C++ OOP  11\clsUtil.h(66,21): warning C4102: 'defualt': unreferenced label
+  (compiling source file 'ConsoleApplication1.cpp')
+  
+C:\Users\DELL\Desktop\Directries\RoadMapMohamed\Courses\Projet Bank C++ OOP  11\clsUser.h(190,12): warning C4240: nonstandard extension used: access to 'clsUser::stLoginRegisterRecord' now defined to be 'public', previously it was defined to be 'private'
+  (compiling source file 'ConsoleApplication1.cpp')
+      C:\Users\DELL\Desktop\Directries\RoadMapMohamed\Courses\Projet Bank C++ OOP  11\clsUser.h(26,12):
+      see declaration of 'clsUser::stLoginRegisterRecord'
+  
+C:\Users\DELL\Desktop\Directries\RoadMapMohamed\Courses\Projet Bank C++ OOP  11\clsInputValidate.h(114,16): warning C4244: 'initializing': conversion from 'double' to 'float', possible loss of data
+  (compiling source file 'ConsoleApplication1.cpp')
+  
+C:\Users\DELL\Desktop\Directries\RoadMapMohamed\Courses\Projet Bank C++ OOP  11\clsInputValidate.h(118,26): warning C4244: '=': conversion from 'double' to 'float', possible loss of data
+  (compiling source file 'ConsoleApplication1.cpp')
+  
+C:\Users\DELL\Desktop\Directries\RoadMapMohamed\Courses\Projet Bank C++ OOP  11\clsBankClient.h(205,12): warning C4240: nonstandard extension used: access to 'clsBankClient::stTrnsferLogRecord' now defined to be 'public', previously it was defined to be 'private'
+  (compiling source file 'ConsoleApplication1.cpp')
+      C:\Users\DELL\Desktop\Directries\RoadMapMohamed\Courses\Projet Bank C++ OOP  11\clsBankClient.h(151,12):
+      see declaration of 'clsBankClient::stTrnsferLogRecord'
+  
+C:\Users\DELL\Desktop\Directries\RoadMapMohamed\Courses\Projet Bank C++ OOP  11\clsBankClient.h(29,65): warning C4244: 'argument': conversion from 'double' to 'float', possible loss of data
+  (compiling source file 'ConsoleApplication1.cpp')
+  
+C:\Users\DELL\Desktop\Directries\RoadMapMohamed\Courses\Projet Bank C++ OOP  11\clsBankClient.h(161,39): warning C4244: '=': conversion from 'double' to 'float', possible loss of data
+  (compiling source file 'ConsoleApplication1.cpp')
+  
+C:\Users\DELL\Desktop\Directries\RoadMapMohamed\Courses\Projet Bank C++ OOP  11\clsBankClient.h(162,48): warning C4244: '=': conversion from 'double' to 'float', possible loss of data
+  (compiling source file 'ConsoleApplication1.cpp')
+  
+C:\Users\DELL\Desktop\Directries\RoadMapMohamed\Courses\Projet Bank C++ OOP  11\clsBankClient.h(163,49): warning C4244: '=': conversion from 'double' to 'float', possible loss of data
+  (compiling source file 'ConsoleApplication1.cpp')
+  
+C:\Users\DELL\Desktop\Directries\RoadMapMohamed\Courses\Projet Bank C++ OOP  11\clsBankClient.h(415,28): warning C4244: '+=': conversion from 'double' to 'float', possible loss of data
+  (compiling source file 'ConsoleApplication1.cpp')
+  
+C:\Users\DELL\Desktop\Directries\RoadMapMohamed\Courses\Projet Bank C++ OOP  11\clsBankClient.h(428,32): warning C4244: '-=': conversion from 'double' to 'float', possible loss of data
+  (compiling source file 'ConsoleApplication1.cpp')
+  
+C:\Users\DELL\Desktop\Directries\RoadMapMohamed\Courses\Projet Bank C++ OOP  11\clsAddNewClientScreen.h(31,70): warning C4244: 'argument': conversion from 'double' to 'float', possible loss of data
+  (compiling source file 'ConsoleApplication1.cpp')
+  
+C:\Users\DELL\Desktop\Directries\RoadMapMohamed\Courses\Projet Bank C++ OOP  11\clsUpdateClientScreen.h(47,66): warning C4244: 'argument': conversion from 'double' to 'float', possible loss of data
+  (compiling source file 'ConsoleApplication1.cpp')
+  
+C:\Users\DELL\Desktop\Directries\RoadMapMohamed\Courses\Projet Bank C++ OOP  11\clsTotalBalancesScreen.h(57,82): warning C4244: 'argument': conversion from 'double' to '__int64', possible loss of data
+  (compiling source file 'ConsoleApplication1.cpp')
+  
+C:\Users\DELL\Desktop\Directries\RoadMapMohamed\Courses\Projet Bank C++ OOP  11\clsTransferScreen.h(42,51): warning C4244: '=': conversion from 'double' to 'float', possible loss of data
+  (compiling source file 'ConsoleApplication1.cpp')
+  
+C:\Users\DELL\Desktop\Directries\RoadMapMohamed\Courses\Projet Bank C++ OOP  11\clsTransferScreen.h(47,53): warning C4244: '=': conversion from 'double' to 'float', possible loss of data
+  (compiling source file 'ConsoleApplication1.cpp')
+  
+C:\Users\DELL\Desktop\Directries\RoadMapMohamed\Courses\Projet Bank C++ OOP  11\clsCurrency.h(27,17): warning C4244: 'argument': conversion from 'double' to 'float', possible loss of data
+  (compiling source file 'ConsoleApplication1.cpp')
+  
+C:\Users\DELL\Desktop\Directries\RoadMapMohamed\Courses\Projet Bank C++ OOP  11\clsUpdateCurrencyRateScreen.h(17,52): warning C4244: '=': conversion from 'double' to 'float', possible loss of data
+  (compiling source file 'ConsoleApplication1.cpp')
+  
+C:\Users\DELL\Desktop\Directries\RoadMapMohamed\Courses\Projet Bank C++ OOP  11\clsCurrencyCalculatorScreen.h(16,51): warning C4244: '=': conversion from 'double' to 'float', possible loss of data
+  (compiling source file 'ConsoleApplication1.cpp')
+  
+C:\Users\DELL\Desktop\Directries\RoadMapMohamed\Courses\Projet Bank C++ OOP  11\clsBankClient.h(372,1): warning C4715: 'clsBankClient::Save': not all control paths return a value
+C:\Users\DELL\Desktop\Directries\RoadMapMohamed\Courses\Projet Bank C++ OOP  11\clsUser.h(346,1): warning C4715: 'clsUser::Save': not all control paths return a value
+C:\Users\DELL\Desktop\Directries\RoadMapMohamed\Courses\Projet Bank C++ OOP  11\clsBankClient.h(432,1): warning C4715: 'clsBankClient::Withdraw': not all control paths return a value
+  ConsoleApplication1.vcxproj -> C:\Users\DELL\Desktop\Directries\RoadMapMohamed\Courses\Projet Bank C++ OOP  11\x64\Debug\ConsoleApplication1.exe
